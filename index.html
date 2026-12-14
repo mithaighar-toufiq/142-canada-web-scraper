@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#142 Canada Web Scraper — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="48" height="48" viewBox="0 0 48 48" aria-label="logo"><rect x="3" y="8" width="42" height="32" rx="4" fill="#fff" stroke="#d80621" stroke-width="2.5"/><rect x="3" y="8" width="9" height="32" fill="#d80621"/><rect x="36" y="8" width="9" height="32" fill="#d80621"/><path d="M24 15l2.2 4.6 4.8-1.6-2.6 4.2 3.4 2.4-4.6.8 1 4.6L24 26.6 19.8 30l1-4.6-4.6-.8 3.4-2.4L17 18l4.8 1.6z" fill="#d80621"/></svg>
+<div><h1><span>#142</span> Canada Listings Scraper</h1><div class="sub">Intermediate &middot; Canada Web Scraper (local extraction)</div></div>
+<span class="badge">NO EXTERNAL FETCHING</span></header>
+<main>
+<div><section class="card"><h2>1. HTML source</h2>
+<p class="sub" style="line-height:1.6">This tool never fetches websites. It extracts data from HTML you paste here, or from the built-in <b>sample</b> Canada rental-listings page (fictional listings). Paste HTML from a page you have the right to use.</p>
+<textarea id="htmlIn" spellcheck="false" placeholder="Paste listing HTML here..."></textarea>
+<div><button class="ghost" id="sampleBtn">Load sample Canada listings</button>
+<button class="ghost" id="clearBtn">Clear</button></div>
+<h2 style="margin-top:18px">2. Selectors</h2>
+<div class="selGrid">
+<div><label>Listing item</label><input id="selItem" value=".listing"></div>
+<div><label>Title</label><input id="selTitle" value=".title"></div>
+<div><label>City</label><input id="selCity" value=".city"></div>
+<div><label>Price</label><input id="selPrice" value=".price"></div>
+<div><label>Beds / detail</label><input id="selBeds" value=".beds"></div>
+<div><label>Filter city contains</label><input id="filterCity" placeholder="e.g. Toronto"></div></div>
+<button id="scrapeBtn">Extract listings</button>
+<div class="msg" id="msg"></div></section></div>
+<div><section class="card"><h2>Extracted data</h2>
+<div class="stats"><div class="stat"><b id="stCount">0</b><span>listings</span></div>
+<div class="stat"><b id="stAvg">—</b><span>avg price (CAD)</span></div>
+<div class="stat"><b id="stMin">—</b><span>lowest</span></div>
+<div class="stat"><b id="stCities">0</b><span>cities</span></div></div>
+<div id="tableWrap"><div class="empty">Nothing extracted yet.<br>Load the sample listings and press “Extract listings”.</div></div>
+<button id="csvBtn" disabled>Download CSV</button><button class="ghost" id="jsonBtn" disabled>Download JSON</button>
+<p class="sub">Click a column header to sort. Last extraction is remembered in this browser (localStorage).</p>
+</section></div></main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
